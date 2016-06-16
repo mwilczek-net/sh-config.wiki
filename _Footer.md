@@ -1,0 +1,1 @@
+BashConfig by Miroslaw Wilczek - [mwilczek-net.github.io](https://mwilczek-net.github.io)
