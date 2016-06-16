@@ -1,1 +1,1 @@
-# # # # BashConfig
+# BashConfig
