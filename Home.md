@@ -1,4 +1,4 @@
-# BashConfig
+# bash-config
 
 Repository created for storing my basic bash configuration and scripts.
 
