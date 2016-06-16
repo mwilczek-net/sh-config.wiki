@@ -1,1 +1,1 @@
-[BashConfig](https://github.com/mwilczek-net/bash-config) by Miroslaw Wilczek - [mwilczek-net.github.io](https://mwilczek-net.github.io)
+[bash-config](https://github.com/mwilczek-net/bash-config) by Miroslaw Wilczek - [mwilczek-net.github.io](https://mwilczek-net.github.io)
