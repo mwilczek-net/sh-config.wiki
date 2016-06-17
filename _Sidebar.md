@@ -1,4 +1,4 @@
 * [[HOME | home]]
 * Folders
-  * ALL OS
-  * OS X
+  * [[ALL OS | ALL OS ]]
+  * [[ OS X | OS X ]]
