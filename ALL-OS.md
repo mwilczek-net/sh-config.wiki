@@ -1,4 +1,4 @@
-# ALL OS
+# About content
 
 Scripts and configuration files that should work wherever available:
 * BASH 3.2 or newer,
