@@ -1,0 +1,1 @@
+# ALL OS/bash_templates
